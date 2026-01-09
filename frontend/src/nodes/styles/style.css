@@ -1,0 +1,74 @@
+.node {
+  min-width: 180px;
+  background: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+}
+
+.node-header {
+  padding: 8px 12px;
+  border-bottom: 1px solid #333;
+  font-weight: 600;
+  background: linear-gradient(180deg, #2a2a2a, #1f1f1f);
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.node-body {
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.node label {
+  display: flex;
+  flex-direction: column;
+  font-size: 11px;
+  gap: 2px;
+}
+
+.node input,
+.node select,
+.node textarea {
+  background: #111;
+  color: #fff;
+  border: 1px solid #333;
+  border-radius: 4px;
+  padding: 4px 6px;
+  font-size: 11px;
+}
+
+.node input:focus,
+.node select:focus,
+.node textarea:focus {
+  outline: none;
+  border-color: #4f9cff;
+}
+
+/* Updated handle styles - more visible */
+.react-flow__handle {
+  width: 12px !important;
+  height: 12px !important;
+  background: #4f9cff !important;
+  border: 2px solid #fff !important;
+  border-radius: 50%;
+}
+
+.react-flow__handle:hover {
+  background: #66b3ff !important;
+  transform: scale(1.2);
+  transition: all 0.2s ease;
+}
+
+/* Make sure handles are positioned correctly */
+.react-flow__handle-left {
+  left: -6px;
+}
+
+.react-flow__handle-right {
+  right: -6px;
+}
