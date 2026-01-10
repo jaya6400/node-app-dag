@@ -4,6 +4,8 @@ A simplified visual pipeline builder inspired by VectorShift. Users can construc
 
 ---
 
+**Demo Video:** [Link](https://drive.google.com/file/d/10B6t7veyzNIH2cQbg4hP07KUXyw90mu7/view?usp=drive_link)
+
 ## Features
 
 ### Frontend
