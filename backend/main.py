@@ -36,6 +36,7 @@ def parse_pipeline(payload: PipelineRequest):
     graph = defaultdict(list)
     in_degree = defaultdict(int)
 
+    #Kahn's Algorithm - checks whether a graph is acyclic or not
     for edge in edges:
         source = edge["source"]
         target = edge["target"]
