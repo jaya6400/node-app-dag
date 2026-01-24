@@ -1,6 +1,6 @@
 # Node DAG Pipeline Builder
 
-A simplified visual pipeline builder inspired by VectorShift. Users can construct pipelines using draggable nodes, connect them visually, and validate whether the resulting pipeline forms a Directed Acyclic Graph (DAG).
+A simplified visual pipeline builder. Users can construct pipelines using draggable nodes, connect them visually, and validate whether the resulting pipeline forms a Directed Acyclic Graph (DAG).
 
 ---
 
